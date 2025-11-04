@@ -1,0 +1,9 @@
+# Build output
+out/
+
+# IDE files
+*.iml
+.vscode/
+
+# External libraries
+lib/*.jar
